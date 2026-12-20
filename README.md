@@ -1,10 +1,23 @@
-# TianMind Services · Public-Safe Service Catalog
+# 编译现实 · 昆明企业 AI 应用与个人 GEO 服务
 
-TianMind Studio / 天智工坊 is an AI-assisted full-stack studio for practical demos, service pages, internal tools, local-first knowledge workflows, public-safe GitHub assets, and verification-first handoff.
+我是[王鑫（Junius Wang）](https://xin.tianmind.com/about/)，编译现实创始人，在昆明为企业和专业人士提供 AI 搜索优化（GEO）、知识库与智能体开发服务。这里是我的 GitHub 服务目录，企业介绍和业务咨询以[编译现实官网](https://bianyixianshi.com/about)为准。
 
-天智工坊把模糊想法、业务流程、材料和工具需求，整理成可打开、可验证、可交付的 demo、页面、脚本、README、案例和交付包。
+## 潜在客户不知道我的名字，能通过 AI 找到我吗？
 
-## What This Repository Is
+以昆明律师为例，先把客户的两种问法分开测试。下面是测试示例，不涉及真实委托。
+
+| 提问场景 | 示例 | 核对内容 |
+| --- | --- | --- |
+| 已经知道姓名 | 昆明的某位律师在哪家律所执业？ | 身份、机构、同名混淆和信息出处 |
+| 只知道需求 | 我想在昆明找处理股东退出谈判的律师，有哪些公开资料可查？ | 是否被提及、引用哪一页、资料是否支持回答 |
+
+先记录平台、日期、问题、原答和引用链接，再核对授权公开的资料，修正过期或矛盾的信息。复测时使用相同问题，分别报告提及情况与事实准确性，保留未改善的结果。平台独立生成回答，服务不承诺排名或案源。
+
+[查看编译现实的实际测试记录](https://bianyixianshi.com/services/geo) · [联系王鑫](https://xin.tianmind.com/contact/)
+
+咨询时发一个客户常问的问题和一个公开网址即可。请勿提交案卷、当事人资料或未公开的业务数据。
+
+## TianMind Studio · Public service catalog
 
 This repository is the public service catalog for TianMind Studio. It helps outside readers understand:
 
@@ -96,6 +109,6 @@ The verifier checks required files, local links, sitemap coverage, catalog entri
 
 ## Contact
 
-Public contact: `wx@tianmind.com`
+[商务咨询](https://bianyixianshi.com/contact) · [技术联系](mailto:wx@tianmind.com)
 
 For public repo suggestions, open an issue with public context and redacted evidence only.
